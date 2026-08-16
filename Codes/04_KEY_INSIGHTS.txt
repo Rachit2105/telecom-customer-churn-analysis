@@ -1,0 +1,20 @@
+KEY INSIGHTS:
+
+1. Month-to-Month contract customers have the highest churn rate.
+
+2. Customers with low tenure are more likely to churn.
+
+3. Higher monthly charges are associated with increased churn.
+
+4. Fiber Optic users show higher churn compared to DSL users.
+
+5. Customers using Electronic Check have a relatively higher churn rate.
+
+6. Customers without Online Security and Tech Support are more likely to churn.
+
+7. Customers with long-term contracts and additional services show better retention.
+
+8. Logistic Regression performed best, achieving approximately 81% accuracy.
+
+9. Overall, contract type, tenure, monthly charges, payment method, and additional services were the key factors
+   associated with churn.
